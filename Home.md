@@ -1,4 +1,4 @@
-Welcome to the project-analyzer wiki!# project-analyzer (帮助分析项目中的代码统计)
+# project-analyzer (帮助分析项目中的代码统计)
 
 ### 简介
 
